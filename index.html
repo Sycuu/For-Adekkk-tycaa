@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Happy Birthday, Little Princess 💗</title>
+  <meta name="description" content="A birthday surprise, made with love by your brother.">
+  <meta name="theme-color" content="#F8C8DC">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E💗%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="locked">
+
+  <!-- ============ A. OPENING SURPRISE ============ -->
+  <div id="intro" class="intro" role="dialog" aria-modal="true" aria-label="Opening surprise">
+    <div class="decor" id="introDecor" aria-hidden="true"></div>
+    <div class="intro-inner">
+      <p class="intro-title">Hey, Little Princess! 💗</p>
+      <p class="intro-sub">Someone has prepared something special for you...</p>
+
+      <div class="gift idle" id="introGift" aria-hidden="true">
+        <div class="gift-glow"></div>
+        <div class="gift-box"></div>
+        <div class="gift-lid"><span class="gift-bow"><i></i></span></div>
+      </div>
+
+      <button class="btn btn-primary btn-lg" id="openBtn" type="button">Open Your Surprise</button>
+    </div>
+  </div>
+
+  <!-- ============ MAIN SITE ============ -->
+  <div id="app" inert>
+    <div class="decor" id="decor" aria-hidden="true"></div>
+
+    <!-- Navigation -->
+    <nav class="nav glass" aria-label="Main navigation">
+      <a href="#home" data-nav class="active"><span class="ni" aria-hidden="true">🏡</span><span class="nl">Home</span></a>
+      <a href="#countdown" data-nav><span class="ni" aria-hidden="true">⏳</span><span class="nl">Countdown</span></a>
+      <a href="#memories" data-nav><span class="ni" aria-hidden="true">📸</span><span class="nl">Memories</span></a>
+      <a href="#games" data-nav><span class="ni" aria-hidden="true">🎮</span><span class="nl">Mini Games</span></a>
+      <a href="#letter" data-nav><span class="ni" aria-hidden="true">💌</span><span class="nl">Birthday Letter</span></a>
+      <a href="#surprise" data-nav id="navSurprise"><span class="ni" aria-hidden="true">🎂</span><span class="nl">Surprise</span></a>
+    </nav>
+
+    <!-- Music player -->
+    <div class="player glass" id="player">
+      <button class="icon-btn" id="playBtn" type="button" aria-label="Play music">
+        <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z" fill="currentColor"/></svg>
+        <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="4.5" height="14" rx="1.5" fill="currentColor"/><rect x="13.5" y="5" width="4.5" height="14" rx="1.5" fill="currentColor"/></svg>
+      </button>
+      <div class="eq" id="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      <span class="player-text" id="playerText" role="status">Tap play for music</span>
+      <button class="icon-btn" id="muteBtn" type="button" aria-label="Mute music">
+        <svg class="i-vol" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 19V5L7.5 9.5H4z" fill="currentColor"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        <svg class="i-mute" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 19V5L7.5 9.5H4z" fill="currentColor"/><path d="M16 9.5l5 5M21 9.5l-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+    <audio id="bgm" loop preload="none" src="assets/music/birthday-song.mp3"></audio>
+
+    <main>
+      <!-- ============ HOME ============ -->
+      <header id="home" class="section hero">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="hero-hand">Dear <span data-name>Adek</span>,</p>
+            <h1 class="hero-title">Happy<br>Birthday!</h1>
+            <p class="hero-text">A little world made just for you, with memories, games, a letter, and a few secrets waiting inside.</p>
+            <a class="btn btn-primary" href="#countdown">Start the celebration</a>
+          </div>
+          <div class="hero-photo">
+            <figure class="polaroid hero-polaroid" style="--ar:1281/960;--rot:3deg" data-sticker="🎀">
+              <span class="ph"><img src="assets/images/2.jpg" width="1281" height="960" alt="A smiling portrait of the birthday girl in glasses and a dark hijab"></span>
+              <figcaption>Hallowww, Adekkkk 💗</figcaption>
+            </figure>
+            <span class="deco d-balloon1" aria-hidden="true">🎈</span>
+            <span class="deco d-balloon2" aria-hidden="true">🎈</span>
+            <span class="deco d-flower" aria-hidden="true">🌸</span>
+            <span class="deco d-spark" aria-hidden="true">✨</span>
+          </div>
+        </div>
+      </header>
+
+      <!-- ============ COUNTDOWN ============ -->
+      <section id="countdown" class="section tint">
+        <div class="sec-head">
+          <h2>Counting down to your special day</h2>
+          <p class="sub">Every tick of the clock brings us closer to the celebration.</p>
+        </div>
+
+        <div class="cd-wrap glass">
+          <div class="cd-grid" id="cdGrid" role="timer" aria-live="off">
+            <div class="cd-box"><span class="cd-num" data-unit="days">00</span><span class="cd-label">Days</span></div>
+            <div class="cd-box"><span class="cd-num" data-unit="hours">00</span><span class="cd-label">Hours</span></div>
+            <div class="cd-box"><span class="cd-num" data-unit="minutes">00</span><span class="cd-label">Minutes</span></div>
+            <div class="cd-box"><span class="cd-num" data-unit="seconds">00</span><span class="cd-label">Seconds</span></div>
+          </div>
+
+          <div class="cd-birthday" id="cdBirthday" hidden>
+            <p class="cd-big">Happy Birthday!</p>
+            <p class="cd-greeting" id="cdGreeting"></p>
+            <button class="btn btn-primary" id="celebrateBtn" type="button">Celebrate 🎉</button>
+          </div>
+
+          <p class="cd-target" id="cdTarget"></p>
+        </div>
+
+        <div class="facts">
+          <span class="chip" id="factBorn">Born on December 5, 2007</span>
+          <span class="chip" id="factTurning">Turning 19 in 2026</span>
+        </div>
+      </section>
+
+      <!-- ============ MEMORIES ============ -->
+      <section id="memories" class="section">
+        <div class="sec-head">
+          <h2>Little Pieces of Happiness 📸</h2>
+          <p class="sub">Every picture holds a beautiful memory.</p>
+          <p class="hint-hand">Tap a photo to see it bigger</p>
+        </div>
+
+        <!-- ✏️ EDIT: change the text inside each <figcaption> to change the captions -->
+        <div class="gallery" id="gallery">
+          <figure class="polaroid" style="--ar:1280/720;--rot:-3deg" data-sticker="🎀">
+            <button class="photo-btn" type="button" aria-label="Open photo 1">
+              <span class="ph"><img src="assets/images/1.png" width="1280" height="720" alt="Photo 1: a cute pose with a finger on her cheek" loading="lazy" decoding="async"></span>
+            </button>
+            <figcaption>Cutie pose: activated 😎</figcaption>
+          </figure>
+
+          <figure class="polaroid" style="--ar:1281/960;--rot:2deg" data-sticker="✨">
+            <button class="photo-btn" type="button" aria-label="Open photo 2">
+              <span class="ph"><img src="assets/images/2.jpg" width="1281" height="960" alt="Photo 2: portrait wearing glasses" loading="lazy" decoding="async"></span>
+            </button>
+            <figcaption>Glasses on, cuteness level: max</figcaption>
+          </figure>
+
+          <figure class="polaroid" style="--ar:720/1280;--rot:-1.5deg" data-sticker="🐱">
+            <button class="photo-btn" type="button" aria-label="Open photo 3">
+              <span class="ph"><img src="assets/images/3.png" width="720" height="1280" alt="Photo 3: cuddling a fluffy white cat" loading="lazy" decoding="async"></span>
+            </button>
+            <figcaption>Best cuddle buddy award goes to the kitty</figcaption>
+          </figure>
+
+          <figure class="polaroid" style="--ar:720/1280;--rot:3deg" data-sticker="🌸">
+            <button class="photo-btn" type="button" aria-label="Open photo 4">
+              <span class="ph"><img src="assets/images/4.png" width="720" height="1280" alt="Photo 4: a sweet smiling selfie collage" loading="lazy" decoding="async"></span>
+            </button>
+            <figcaption>That smile could light up any room</figcaption>
+          </figure>
+
+          <figure class="polaroid" style="--ar:720/1280;--rot:-2.5deg" data-sticker="💗">
+            <button class="photo-btn" type="button" aria-label="Open photo 5">
+              <span class="ph"><img src="assets/images/5.png" width="720" height="1280" alt="Photo 5: close-up selfie collage" loading="lazy" decoding="async"></span>
+            </button>
+            <figcaption>Selfie queen, reporting for duty 👑</figcaption>
+          </figure>
+
+          <figure class="polaroid" style="--ar:560/1010;--rot:1.5deg" data-sticker="🎈">
+            <button class="photo-btn" type="button" aria-label="Open photo 6">
+              <span class="ph"><img src="assets/images/6.png" width="560" height="1010" alt="Photo 6: posing with a friend" loading="lazy" decoding="async"></span>
+            </button>
+            <figcaption>Partners in crime, always ✌️</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- ============ MINI GAMES ============ -->
+      <section id="games" class="section tint">
+        <div class="sec-head">
+          <h2>Time to play 🎮</h2>
+          <p class="sub">Finish both games to unlock a secret gift.</p>
+          <div class="quest" aria-live="polite">
+            <span class="chip" data-q="g1"><b>○</b> Catch the Hearts</span>
+            <span class="chip" data-q="g2"><b>○</b> Guess the Cute Animal</span>
+          </div>
+        </div>
+
+        <div class="games-grid">
+          <!-- GAME 1 -->
+          <article class="game-card" aria-labelledby="g1title">
+            <h3 id="g1title">Catch the Hearts 💗</h3>
+            <p class="game-desc">Steer the basket with your mouse or finger, or tap the hearts to catch them.</p>
+            <div class="hud">
+              <span>Score <b id="hScore">0</b></span>
+              <span>Time <b id="hTime">30</b></span>
+              <span>Best <b id="hBest">0</b></span>
+            </div>
+            <div class="arena" id="arena" tabindex="0" aria-label="Catch the hearts game area. Use left and right arrow keys, mouse, or touch to move the basket.">
+              <div class="basket" id="basket" aria-hidden="true">🧺</div>
+              <div class="arena-overlay" id="arenaOverlay"></div>
+            </div>
+          </article>
+
+          <!-- GAME 2 -->
+          <article class="game-card" aria-labelledby="g2title">
+            <h3 id="g2title">Guess the Cute Animal 🐼</h3>
+            <p class="game-desc">Look at the cute picture and pick its English name. Easy peasy!</p>
+            <div class="quiz" id="quiz"></div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ============ BIRTHDAY LETTER ============ -->
+      <section id="letter" class="section">
+        <div class="sec-head">
+          <h2>A Little Letter From Your Brother</h2>
+          <p class="sub">Tap the envelope to open it.</p>
+        </div>
+
+        <div class="env-stage">
+          <div class="envelope" id="envelope" role="button" tabindex="0" aria-expanded="false" aria-controls="sheetWrap" aria-label="Open the letter">
+            <div class="env-back"></div>
+            <div class="env-peek"></div>
+            <div class="env-pocket"></div>
+            <div class="env-flap"></div>
+            <div class="seal" aria-hidden="true">💗</div>
+          </div>
+          <p class="hint-hand" id="envHint">✨ tap to open ✨</p>
+        </div>
+
+        <div class="sheet-wrap" id="sheetWrap">
+          <div class="sheet-clip">
+            <article class="sheet" aria-live="off">
+              <div id="letterBody"></div>
+              <button class="btn btn-soft btn-sm" id="skipTyping" type="button">Show the whole letter</button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ SURPRISE ============ -->
+      <section id="surprise" class="section tint">
+        <div class="sec-head">
+          <h2>The Grand Finale 🎂</h2>
+          <p class="sub">Close your eyes, think of something wonderful, and make a wish.</p>
+        </div>
+
+        <div class="cake-stage" id="cakeStage">
+          <span class="deco c-balloon1" aria-hidden="true">🎈</span>
+          <span class="deco c-balloon2" aria-hidden="true">🎈</span>
+          <span class="deco c-ribbon" aria-hidden="true">🎀</span>
+
+          <svg class="cake" id="cake" viewBox="0 0 320 320" role="img" aria-label="A birthday cake with five lit candles">
+            <defs>
+              <linearGradient id="gPink" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F8C8DC"/><stop offset="1" stop-color="#EBA7C0"/></linearGradient>
+              <linearGradient id="gCream" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF8F0"/><stop offset="1" stop-color="#FADADD"/></linearGradient>
+              <radialGradient id="gFlame" cx="50%" cy="70%" r="65%"><stop offset="0" stop-color="#FFFBD6"/><stop offset=".5" stop-color="#FFD36B"/><stop offset="1" stop-color="#FF9A5C"/></radialGradient>
+              <radialGradient id="gGlow"><stop offset="0" stop-color="#FFE6A0" stop-opacity=".7"/><stop offset="1" stop-color="#FFE6A0" stop-opacity="0"/></radialGradient>
+              <clipPath id="clipBottom"><rect x="45" y="190" width="230" height="92" rx="16"/></clipPath>
+              <clipPath id="clipTop"><rect x="80" y="118" width="160" height="76" rx="14"/></clipPath>
+            </defs>
+
+            <!-- plate -->
+            <ellipse cx="160" cy="286" rx="150" ry="18" fill="#FFFFFF" stroke="#D8A0A8" stroke-width="2"/>
+            <ellipse cx="160" cy="284" rx="132" ry="12" fill="#FFE4EC"/>
+
+            <!-- bottom tier -->
+            <rect x="45" y="190" width="230" height="92" rx="16" fill="url(#gPink)"/>
+            <g clip-path="url(#clipBottom)">
+              <path d="M45 190 H275 V206 a11.5 11.5 0 0 1 -23 0 a11.5 11.5 0 0 1 -23 0 a11.5 11.5 0 0 1 -23 0 a11.5 11.5 0 0 1 -23 0 a11.5 11.5 0 0 1 -23 0 a11.5 11.5 0 0 1 -23 0 a11.5 11.5 0 0 1 -23 0 a11.5 11.5 0 0 1 -23 0 a11.5 11.5 0 0 1 -23 0 a11.5 11.5 0 0 1 -23 0 Z" fill="#FFFFFF"/>
+              <g fill="#D8A0A8" font-family="Georgia, serif" font-size="18" text-anchor="middle">
+                <text x="75" y="252">♥</text><text x="118" y="262">♥</text><text x="160" y="252">♥</text><text x="202" y="262">♥</text><text x="245" y="252">♥</text>
+              </g>
+              <g fill="#FFFFFF" opacity=".8"><circle cx="62" cy="270" r="3"/><circle cx="97" cy="274" r="3"/><circle cx="139" cy="274" r="3"/><circle cx="181" cy="274" r="3"/><circle cx="223" cy="274" r="3"/><circle cx="258" cy="270" r="3"/></g>
+            </g>
+
+            <!-- top tier -->
+            <rect x="80" y="118" width="160" height="76" rx="14" fill="url(#gCream)"/>
+            <g clip-path="url(#clipTop)">
+              <path d="M80 118 H240 V132 a8 8 0 0 1 -16 0 a8 8 0 0 1 -16 0 a8 8 0 0 1 -16 0 a8 8 0 0 1 -16 0 a8 8 0 0 1 -16 0 a8 8 0 0 1 -16 0 a8 8 0 0 1 -16 0 a8 8 0 0 1 -16 0 a8 8 0 0 1 -16 0 a8 8 0 0 1 -16 0 Z" fill="#F8C8DC"/>
+            </g>
+            <text id="cakeAge" x="160" y="178" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-weight="700" font-size="36" fill="#D8A0A8">19</text>
+            <circle cx="95" cy="116" r="7" fill="#C95C7E"/><circle cx="225" cy="116" r="7" fill="#C95C7E"/>
+            <path d="M95 109 q3 -9 9 -10 M225 109 q-3 -9 -9 -10" fill="none" stroke="#7BA37B" stroke-width="2" stroke-linecap="round"/>
+
+            <!-- candles (x = 104, 132, 160, 188, 216) -->
+            <g id="candles">
+              <g><rect x="100" y="84" width="8" height="36" rx="3" fill="#FFFFFF"/><path d="M100 94 h8 M100 104 h8 M100 114 h8" stroke="#F8C8DC" stroke-width="3"/></g>
+              <g><rect x="128" y="84" width="8" height="36" rx="3" fill="#F8C8DC"/><path d="M128 94 h8 M128 104 h8 M128 114 h8" stroke="#FFFFFF" stroke-width="3"/></g>
+              <g><rect x="156" y="84" width="8" height="36" rx="3" fill="#FFFFFF"/><path d="M156 94 h8 M156 104 h8 M156 114 h8" stroke="#D8A0A8" stroke-width="3"/></g>
+              <g><rect x="184" y="84" width="8" height="36" rx="3" fill="#F8C8DC"/><path d="M184 94 h8 M184 104 h8 M184 114 h8" stroke="#FFFFFF" stroke-width="3"/></g>
+              <g><rect x="212" y="84" width="8" height="36" rx="3" fill="#FFFFFF"/><path d="M212 94 h8 M212 104 h8 M212 114 h8" stroke="#F8C8DC" stroke-width="3"/></g>
+            </g>
+
+            <!-- flames -->
+            <g id="flames">
+              <g transform="translate(104 84)"><circle class="flame-glow" cx="0" cy="-14" r="18" fill="url(#gGlow)"/><g class="flame"><path d="M0 -1 C-6 -9 -4 -18 0 -28 C4 -18 6 -9 0 -1 Z" fill="url(#gFlame)"/></g><circle class="smoke" cx="0" cy="-14" r="5" fill="#D9C9CF"/></g>
+              <g transform="translate(132 84)"><circle class="flame-glow" cx="0" cy="-14" r="18" fill="url(#gGlow)"/><g class="flame"><path d="M0 -1 C-6 -9 -4 -18 0 -28 C4 -18 6 -9 0 -1 Z" fill="url(#gFlame)"/></g><circle class="smoke" cx="0" cy="-14" r="5" fill="#D9C9CF"/></g>
+              <g transform="translate(160 84)"><circle class="flame-glow" cx="0" cy="-14" r="18" fill="url(#gGlow)"/><g class="flame"><path d="M0 -1 C-6 -9 -4 -18 0 -28 C4 -18 6 -9 0 -1 Z" fill="url(#gFlame)"/></g><circle class="smoke" cx="0" cy="-14" r="5" fill="#D9C9CF"/></g>
+              <g transform="translate(188 84)"><circle class="flame-glow" cx="0" cy="-14" r="18" fill="url(#gGlow)"/><g class="flame"><path d="M0 -1 C-6 -9 -4 -18 0 -28 C4 -18 6 -9 0 -1 Z" fill="url(#gFlame)"/></g><circle class="smoke" cx="0" cy="-14" r="5" fill="#D9C9CF"/></g>
+              <g transform="translate(216 84)"><circle class="flame-glow" cx="0" cy="-14" r="18" fill="url(#gGlow)"/><g class="flame"><path d="M0 -1 C-6 -9 -4 -18 0 -28 C4 -18 6 -9 0 -1 Z" fill="url(#gFlame)"/></g><circle class="smoke" cx="0" cy="-14" r="5" fill="#D9C9CF"/></g>
+            </g>
+          </svg>
+
+          <button class="btn btn-primary btn-lg" id="wishBtn" type="button">Make a Wish ✨</button>
+
+          <div class="finale-msg" id="finalMsg" aria-live="polite">
+            <p class="finale-title" id="finalTitle">Happy 19th Birthday, Princess!</p>
+            <p class="finale-text">May all your dreams come true. Keep smiling and keep shining!</p>
+          </div>
+        </div>
+
+        <!-- ============ SECRET SURPRISE ============ -->
+        <div class="secret" id="secret">
+          <div class="secret-stars" aria-hidden="true"></div>
+          <h3 class="secret-title">One more thing...</h3>
+          <p class="secret-hint" id="secretHint">Finish both mini games to unlock a secret gift from your brother.</p>
+
+          <div class="secret-progress" aria-live="polite">
+            <span class="chip chip-dark" data-q="g1"><b>○</b> Catch the Hearts</span>
+            <span class="chip chip-dark" data-q="g2"><b>○</b> Guess the Cute Animal</span>
+          </div>
+
+          <div class="gift gift-gold locked" id="secretGift" aria-hidden="true">
+            <div class="gift-glow"></div>
+            <div class="gift-box"></div>
+            <div class="gift-lid"><span class="gift-bow"><i></i></span></div>
+            <span class="gift-lock">🔒</span>
+          </div>
+
+          <button class="btn btn-gold btn-lg" id="secretBtn" type="button" hidden>Open the Secret Gift 🎁</button>
+
+          <div class="secret-reveal" id="secretReveal" hidden></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Made with love, by your brother 💗</p>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </div>
+
+  <!-- ============ LIGHTBOX ============ -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" aria-hidden="true">
+    <button class="lb-btn lb-close" id="lbClose" type="button" aria-label="Close photo">✕</button>
+    <button class="lb-btn lb-prev" id="lbPrev" type="button" aria-label="Previous photo">‹</button>
+    <button class="lb-btn lb-next" id="lbNext" type="button" aria-label="Next photo">›</button>
+    <figure class="lb-frame" id="lbFrame">
+      <img id="lbImg" alt="">
+      <figcaption><span id="lbCaption"></span><small id="lbCount"></small></figcaption>
+    </figure>
+  </div>
+
+  <!-- Effects -->
+  <div class="night" id="night" aria-hidden="true"></div>
+  <canvas id="fx" aria-hidden="true"></canvas>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
