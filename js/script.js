@@ -69,7 +69,8 @@
 const LETTER = {
   greeting: 'Untuk Adek tersayang,',
   paragraphs: [
-    { text: 'Selamat ulang tahun yang ke-{age}, Adekkk! 💗 Semoga di usia yang baru ini, adek selalu diberikan kesehatan, kebahagiaan, dan umur yang penuh berkah.' },
+    { text: 'Selamat ulang tahun yang ke-{age}, Adekkk! 💗' }, 
+    { text: 'Semoga di usia yang baru ini, adek selalu diberikan kesehatan, kebahagiaan, dan umur yang penuh berkah.' },
 
     { text: 'Semoga segala urusan adek dipermudah, perjalanan kuliahnya lancar, dan semua cita-cita serta harapan adek bisa tercapai satu per satu.' },
 
